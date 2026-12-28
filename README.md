@@ -1,4 +1,4 @@
-# LLM inference benchmark: no engine vs. vLLM
+# LLM inference benchmark: Hugging Face Transformers vs. vLLM on an RTX 4090
 
 How much does an inference engine help when many people use a model at once? This benchmark serves Qwen2.5-7B-Instruct on one RTX 4090 in two ways and measures speed, waiting time and cost.
 
