@@ -59,7 +59,7 @@ You need a machine with one RTX 4090, NVIDIA driver 580 or newer, about 50 GB of
 
 ## Files
 
-- `benchmark.ipynb`: the full benchmark
+- `benchmark.ipynb`: the full benchmark, with the outputs from this run
 - `results/results.csv`: the table above
 - `results/raw/`: output and logs from every run
 - `results/hardware.txt`, `results/versions.txt`: GPU details and exact package versions
